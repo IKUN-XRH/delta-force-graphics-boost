@@ -1,0 +1,6 @@
+id=dfm_cvar_tweak
+name=三角洲画质提升
+version=v1.0
+versionCode=1
+author=IKUN
+description=三角洲行动画质优化：UE4 cvar 改值（剔除草、灌木、装饰，保留树与石头）；纯数据写入，不注入不扫内存
